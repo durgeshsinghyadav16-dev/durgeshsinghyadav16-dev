@@ -1,4 +1,7 @@
-## Hi there 👋
+# 💫 Hi 👋, I'm Durgesh Singh
+**Aspiring Software Engineer | MERN stack developer.**
+
+Email Me 👉 ✉️ **durgeshsinghyadav16@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 <!--
 **durgeshsinghyadav16-dev/durgeshsinghyadav16-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
